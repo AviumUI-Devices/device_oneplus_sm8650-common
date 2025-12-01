@@ -8,7 +8,4 @@
     <!-- Show battery cycle count -->
     <bool name="config_show_battery_cycle_count" translatable="false">true</bool>
 
-    <!-- Hide VRR toggle -->
-    <bool name="config_disableVrrSetting">true</bool>
-
 </resources>
